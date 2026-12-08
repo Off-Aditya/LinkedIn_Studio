@@ -1,0 +1,44 @@
+# Environment files may contain API keys and other local secrets.
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python virtual environments, bytecode, and test caches
+**/.venv/
+**/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node dependencies and generated frontend builds
+**/node_modules/
+**/dist/
+**/build/
+*.tsbuildinfo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Local databases and runtime data
+*.sqlite
+*.sqlite3
+*.db
+instance/
+uploads/
+
+# Editor and operating system files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+Desktop.ini
